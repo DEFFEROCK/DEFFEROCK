@@ -1,8 +1,5 @@
 ## DEFFEROCK
 
-### Activity:
-
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=DEFFEROCK&theme=github-dark&hide_border=true&area=true)
 
 ### Based on:
 
