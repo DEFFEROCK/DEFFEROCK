@@ -6,5 +6,11 @@
 
 ### Dev... Ops:
 
-<img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Bash-Dark.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Git.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Docker.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Kubernetes.svg" width="50">
+<img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Bash-Dark.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Git.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Docker.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Kubernetes.svg" width="50"> 
 
+
+
+
+### Fronted:
+
+<img src="https://github.com/tandpfun/skill-icons/raw/main/icons/AfterEffects.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Premiere.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Photoshop.svg" width="50">
