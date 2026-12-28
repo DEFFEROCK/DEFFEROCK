@@ -1,5 +1,7 @@
 ## DEFFEROCK
 
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=58A6FF&width=500&lines=Software+Development;DevOps+%26+Infrastructure;Motion+Design)
+
 ### Based on:
 
 <img src="https://skillicons.dev/icons?i=python" width="50"> <img src="https://skillicons.dev/icons?i=c" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CPP.svg"  width="50"> <img src="https://github.com/DomHeadroom/skill-icons/raw/main/icons/SQLite.svg" width="50">
