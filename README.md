@@ -1,4 +1,4 @@
-## DEFFEROCK
+## Checkout
 
 ### Based on:
 
