@@ -1,11 +1,5 @@
 ## DEFFEROCK
 
-```text
-~/DEFFEROCK
-├── code       → Development
-├── systems    → DevOps
-└── creative   → Motion Design
-```
 
 ### Based on:
 
