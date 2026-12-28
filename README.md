@@ -1,5 +1,5 @@
 ## DEFFEROCK
-<img src="./line.svg" width="100%">
+
 
 ### Based on:
 
