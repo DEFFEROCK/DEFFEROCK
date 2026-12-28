@@ -17,7 +17,7 @@
 
 
 
-### Contact Me:
+#### Contact Me:
 
 <a href="https://t.me/DEFFEROCKK">
   <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="50" alt="Telegram">
@@ -25,6 +25,4 @@
 <a href="https://discord.com/users/777871634290704414">
   <img src="https://skillicons.dev/icons?i=discord" width="50" alt="Discord">
 </a>
-<a href="mailto:EMAIL">
-  <img src="https://skillicons.dev/icons?i=gmail" width="50" alt="Email">
-</a>
+
