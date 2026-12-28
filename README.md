@@ -10,11 +10,11 @@
 
 <h3>Dev... Ops & Tools:</h3>
 
-<img src="https://skillicons.dev/icons?i=bash,git,docker,kubernetes" width="200">
+<img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Bash-Dark.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Git.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Docker.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Kubernetes.svg" width="50">
 
 <h3>Motion-Design:</h3>
 
-<img src="https://skillicons.dev/icons?i=ae,pr,ps" width="150">
+<img src="https://github.com/tandpfun/skill-icons/raw/main/icons/AfterEffects.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Premiere.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Photoshop.svg" width="50">
 
 </td>
 <td width="34%" valign="top">
@@ -52,9 +52,7 @@
 <td width="33%" valign="top">
 
 <h3>About Me:</h3>
-
-<img src="https://mermaid.ink/img/pako:eNpNzrEKgzAUBdBfCW-uP-BQ0EQdOhTabq8ZgnnFUJNIDBYR_70mSzvew-VyN-i9JijhNfpPP6gQ2UM8HatQNG3b3K78IllRnFmNghYa_WTJRZkamTnyQCqaxcQ1aZ1VID9Wf7nB-zpHsnMinqnFLqhpMP2fdVg5Y4817yScwFKwymgoN4gD2fRSq_CGff8ClWg5_w" width="250">
-
+<img src="https://minecraft.wiki/images/Heart_%28icon%29.png" width="50"> <img src="https://minecraft.wiki/images/Heart_%28icon%29.png" width="50"> <img src="https://minecraft.wiki/images/Heart_%28icon%29.png" width="50">
 </td>
 </tr>
 </table>
