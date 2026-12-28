@@ -1,5 +1,17 @@
 ## DEFFEROCK
 
+### About Me:
+
+```bash
+$ whoami
+DEFFEROCK
+
+$ cat interests.txt
+Software Development
+DevOps & Infrastructure
+Motion Design
+```
+
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=58A6FF&width=500&lines=Software+Development;DevOps+%26+Infrastructure;Motion+Design)
 
 ### Based on:
