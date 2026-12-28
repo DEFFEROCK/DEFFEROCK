@@ -4,3 +4,7 @@
 
 <img src="https://skillicons.dev/icons?i=python" width="50"> <img src="https://skillicons.dev/icons?i=c" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CPP.svg"  width="50"> 
 
+### Dev... Ops:
+
+<img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Bash-Dark.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Git.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Docker.svg" width="50"> <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Kubernetes.svg" width="50">
+
