@@ -25,3 +25,4 @@
   <img src="https://skillicons.dev/icons?i=discord" width="50" alt="Discord">
 </a>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer">
