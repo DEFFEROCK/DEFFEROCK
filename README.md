@@ -1,25 +1,27 @@
 ## DEFFEROCK
 
-<table width="100%">
+<table>
 <tr>
-<td width="40%" valign="top">
+<td valign="top">
 
-<h4>Based on:</h4>
+<h3>Based on:</h3>
 
-<nobr><img src="https://skillicons.dev/icons?i=python" width="50"><img src="https://skillicons.dev/icons?i=c" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CPP.svg" width="50"><img src="https://github.com/DomHeadroom/skill-icons/raw/main/icons/SQLite.svg" width="50"></nobr>
+<img src="https://skillicons.dev/icons?i=python" width="50"><img src="https://skillicons.dev/icons?i=c" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CPP.svg" width="50"><img src="https://github.com/DomHeadroom/skill-icons/raw/main/icons/SQLite.svg" width="50">
 
-<h4>Dev... Ops & Tools:</h4>
+<h3>Dev... Ops & Tools:</h3>
 
-<img src="https://skillicons.dev/icons?i=bash,git,docker,kubernetes" width="200">
+<img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Bash-Dark.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Git.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Docker.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Kubernetes.svg" width="50">
 
-<h4>Motion-Design:</h4>
+<h3>Motion-Design:</h3>
 
-<img src="https://skillicons.dev/icons?i=ae,pr,ps" width="150">
+<img src="https://github.com/tandpfun/skill-icons/raw/main/icons/AfterEffects.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Premiere.svg" width="50"><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Photoshop.svg" width="50">
+
+<pre>                              </pre>
 
 </td>
-<td width="35%" valign="top">
+<td valign="top">
 
-<h4>Focus Areas:</h4>
+<h3>Focus Areas:</h3>
 
 <table>
 <tr>
@@ -49,13 +51,18 @@
 </table>
 
 </td>
-<td width="25%" valign="top">
+<td valign="top">
 
-<h4>About Me:</h4>
+<h3>About Me:</h3>
 
 <img src="https://minecraft.wiki/images/Heart_%28icon%29.png" width="24">
 <img src="https://minecraft.wiki/images/Heart_%28icon%29.png" width="24">
 <img src="https://minecraft.wiki/images/Heart_%28icon%29.png" width="24">
+
+<p>
+Между программированием<br>
+и цифровым искусством.
+</p>
 
 </td>
 </tr>
