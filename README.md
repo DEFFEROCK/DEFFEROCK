@@ -53,7 +53,7 @@
 
 <h3>About Me:</h3>
 
-<img src="https://mermaid.ink/img/graph%20TD%3BA%5BDEFFEROCK%5D--%3EB%5BDevelopment%5D%3BA--%3EC%5BCreativity%5D%3BB--%3ED%5BCode%5D%3BB--%3EE%5BSystems%5D%3BC--%3EF%5BGraphics%5D%3BC--%3EG%5BAnimation%5D?theme=dark" width="250">
+<img src="https://mermaid.ink/img/pako:eNpNzrEKgzAUBdBfCW-uP-BQ0EQdOhTabq8ZgnnFUJNIDBYR_70mSzvew-VyN-i9JijhNfpPP6gQ2UM8HatQNG3b3K78IllRnFmNghYa_WTJRZkamTnyQCqaxcQ1aZ1VID9Wf7nB-zpHsnMinqnFLqhpMP2fdVg5Y4817yScwFKwymgoN4gD2fRSq_CGff8ClWg5_w" width="250">
 
 </td>
 </tr>
