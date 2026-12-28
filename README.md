@@ -2,4 +2,4 @@
 
 #### Based on:
 
-![Python](https://ya.ru/images/search?text=логотип+питон&from=tabbar&search_client=unknown&pos=0&rpt=simage&img_url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc3%2FPython-logo-notext.svg%2F500px-Python-logo-notext.svg.png&lr=213)
+![Python](https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg), ![С](https://avatars.mds.yandex.net/i?id=d54590b59103477f36fbddd9cbbd5ac566bb10da-9107092-images-thumbs&n=13)
